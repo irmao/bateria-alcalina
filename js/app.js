@@ -22,55 +22,8 @@ function mountLayout(){
   });
 }
 
-// ---------- Helpers ----------
-function formatDateBR(iso){
-  const d = new Date(iso + 'T00:00:00');
-  return d.toLocaleDateString('pt-BR', {ano:'numeric', month:'2-digit', day:'2-digit'});
-}
-
-function sortByDateAsc(arr){
-  return arr.slice().sort((a,b)=> new Date(a.date) - new Date(b.date));
-}
-
-function filterByType(arr, type){
-  if(!type) return arr;
-  return arr.filter(e => e.type === type);
-}
-
-// ---------- Agenda ----------
-async function loadAgenda(){
-  const list = document.querySelector('#agenda-list');
-  if(!list) return;
-
-  try{
-    const res = await fetch('data/events.json');
-    let events = await res.json();
-    const type = new URLSearchParams(location.search).get('type');
-
-    events = sortByDateAsc(events);
-    events = filterByType(events, type);
-
-    if(events.length === 0){
-      list.innerHTML = '<p class="muted">Nenhum evento encontrado.</p>';
-      return;
-    }
-
-    list.innerHTML = events.map(e => `
-      <div class="event">
-        <div><strong>${e.title}</strong></div>
-        <div class="muted">${formatDateBR(e.date)} — ${e.location}</div>
-        <div>
-          <span class="badge">${e.type}</span>
-        </div>
-      </div>
-    `).join('');
-  }catch(err){
-    list.innerHTML = '<p class="muted">Erro ao carregar agenda.</p>';
-  }
-}
-
 // ---------- Home preview ----------
-async function loadAgendaPreview() {
+async function loadAgenda() {
   const el = document.querySelector('#agenda-preview');
   if (!el) return;
 
@@ -169,8 +122,49 @@ async function loadCarnaval(){
   }
 }
 
+async function loadRitmos() {
+  const index = document.querySelector('#ritmos-index');
+  const list = document.querySelector('#ritmos-list');
+  if (!index || !list) return;
+
+  try {
+    // Fetch the JSON data
+    const res = await fetch('data/ritmos.json');
+    const grupos = await res.json();
+
+    // Render the navigation index
+    index.innerHTML = grupos.map(grupo => `
+      <li>
+        <a href="#${grupo.grupoRitmico.replace(/\s+/g, '-').toLowerCase()}">${grupo.grupoRitmico}</a>
+        <ul>
+          ${grupo.ritmos.map(ritmo => `
+            <li><a href="#${ritmo.nome ? ritmo.nome.replace(/\s+/g, '-').toLowerCase() : ''}">${ritmo.nome || 'Ritmo sem nome'}</a></li>
+          `).join('')}
+        </ul>
+      </li>
+    `).join('');
+
+    // Render the rhythm groups
+    list.innerHTML = grupos.map(grupo => `
+      <div class="group" id="${grupo.grupoRitmico.replace(/\s+/g, '-').toLowerCase()}">
+        <h2>${grupo.grupoRitmico}</h2>
+        ${grupo.ritmos.map(ritmo => `
+          <div class="card" id="${ritmo.nome ? ritmo.nome.replace(/\s+/g, '-').toLowerCase() : ''}">
+            <h3>${ritmo.nome}</h3>
+            <p class="muted">${ritmo.descricao || ''}</p>
+            ${ritmo.partitura ? `<img src="${ritmo.partitura}" alt="Partitura de ${ritmo.nome}" style="width:100%;border-radius:8px;border:1px solid var(--border)">` : ''}
+          </div>
+        `).join('')}
+      </div>
+    `).join('');
+  } catch (err) {
+    console.error(err);
+    list.innerHTML = '<p class="muted">Erro ao carregar os ritmos.</p>';
+  }
+}
+
 // ---------- Boot ----------
 mountLayout();
 loadAgenda();
-loadAgendaPreview();
 loadCarnaval();
+loadRitmos();

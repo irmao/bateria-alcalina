@@ -8,7 +8,8 @@ export function header(){
         <a href="index.html">Início</a>
         <a href="bateria.html">A Bateria</a>
         <a href="bloco.html">O Bloco</a>
-        <a href="musica.html">Música</a>
+        <a href="musicas.html">Músicas</a>
+        <a href="ritmos.html">Ritmos</a>
         <a href="carnaval.html">Carnaval</a>
         <a href="ensaios.html">Ensaios</a>
         <a href="agenda.html">Agenda</a>

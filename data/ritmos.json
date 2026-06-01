@@ -1,0 +1,207 @@
+[
+  {
+    "grupoRitmico": "Samba",
+    "ritmos": [
+      {
+        "nome": "Samba Cadenciado",
+        "descricao": "Arranjo de samba em andamento mais lento. O samba é o principal ritmo da Bateria Alcalina.",
+        "partitura": ""
+      },
+      {
+        "nome": "Samba Altaneiro",
+        "descricao": "Samba rápido, ou \"samba pra frente\", no estilo Samba Enredo.",
+        "partitura": ""
+      },
+      {
+        "nome": "Samba Doido",
+        "descricao": "Inspirado no Samba Rural Paulista com elementos de Samba Duro",
+        "partitura": "images/partituras/SambaDoido.png"
+      },
+      {
+        "nome": "Samba de Bumbo",
+        "descricao": "",
+        "partitura": ""
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Samba-Reggae Baiano",
+    "ritmos": [
+      {
+        "nome": "Merengue",
+        "descricao": "Adaptação de samba-reggae com pegada mais cadenciada.",
+        "partitura": "images/partituras/SambaReggae_Merengue.png"
+      },
+      {
+        "nome": "Pigdum",
+        "descricao": "Arranjo cujo apelido advém das onomatopeias utilizadas para cantar o ritmo.",
+        "partitura": "images/partituras/SambaReggae_Pigdum.png"
+      },
+      {
+        "nome": "Ilê",
+        "descricao": "Samba duro inspirado na batida do bloco Ilê Aiyê, importante bloco baiano que é também o primeiro bloco afro do Brasil.",
+        "partitura": "images/partituras/SambaReggae_Ile.png"
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Matriz Nordestina e do Norte",
+    "ritmos": [
+      {
+        "nome": "Côco 1",
+        "descricao": "",
+        "partitura": "images/partituras/Coco1.png"
+      },
+      {
+        "nome": "Côco 2",
+        "descricao": "",
+        "partitura": "images/partituras/Coco1.png"
+      },
+      {
+        "nome": "Carimbó",
+        "descricao": "",
+        "partitura": "images/partituras/Carimbo.png"
+      },
+      {
+        "nome": "Xote",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Maracatu",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Ciranda",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Boi",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Baião",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Arrocha",
+        "descricao": "",
+        "partitura": ""
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Cultura Afrobrasileira",
+    "ritmos": [
+      {
+        "nome": "Afoxé",
+        "descricao": "Adaptação do ritmo Ijexá",
+        "partitura": "images/partituras/Afoxe.png"
+      },
+      {
+        "nome": "Ijexá",
+        "descricao": "Outro arrnjo do Ijexá para os instrumentos de samba da Bateria Alcalina",
+        "partitura": "images/partituras/Ijexa.png"
+      },
+      {
+        "nome": "Doze-por-oito",
+        "descricao": "Inspirado no ritmo barravento",
+        "partitura": "images/partituras/DozePorOito.png"
+      },
+      {
+        "nome": "Jongo",
+        "descricao": "Adaptação do Jongo Paulista",
+        "partitura": "images/partituras/Jongo.png"
+      },
+      {
+        "nome": "Afro",
+        "descricao": "Ritmo rápido em compasso 12/8 também inspirado no Jongo",
+        "partitura": ""
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Matriz Africana (cultura mandingue/malinkê)",
+    "ritmos": [
+      {
+        "nome": "Moribayassa",
+        "descricao": "Ritmo tradicional da etnia malinkê, originária da África Ocidental (especialmente Guiné e Mali)",
+        "partitura": "images/partituras/Moribayassa.png"
+      },
+      {
+        "nome": "Toro",
+        "descricao": "Outro ritmo tradicional malinkê",
+        "partitura": "images/partituras/Toro.png"
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Afrocaribenhos",
+    "ritmos": [
+      {
+        "nome": "Reggae",
+        "descricao": "",
+        "partitura": "images/partituras/Reggae.png"
+      },
+      {
+        "nome": "Salsa-Reggae",
+        "descricao": "",
+        "partitura": "images/partituras/SalsaReggae.png"
+      },
+      {
+        "nome": "Funkaribe",
+        "descricao": "",
+        "partitura": "images/partituras/Funkaribe.png"
+      },
+      {
+        "nome": "Rumba Guagancô Cubana",
+        "descricao": "",
+        "partitura": ""
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Funk e Black Music",
+    "ritmos": [
+      {
+        "nome": "Funkadência",
+        "descricao": "",
+        "partitura": "images/partituras/Funkadencia.png"
+      },
+      {
+        "nome": "Everybody dance now",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Afrobeat",
+        "descricao": "",
+        "partitura": ""
+      },
+      {
+        "nome": "Pancadão",
+        "descricao": "",
+        "partitura": ""
+      }
+    ]
+  },
+  {
+    "grupoRitmico": "Outros",
+    "ritmos": [
+      {
+        "nome": "Cinco",
+        "descricao": "Groove em compasso 5/4",
+        "partitura": "images/partituras/Cinco.png"
+      },
+      {
+        "nome": "Valsa",
+        "descricao": "",
+        "partitura": ""
+      }
+    ]
+  }
+]
